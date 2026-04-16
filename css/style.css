@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1d1b56;
+    font-family: "Inika";
+}
+
+.box {
+    width: 1280px;
+    height: 3100px;
+    margin: 0 auto;
+
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background: #FFFDFD;
+}
+
+nav>img {
+    width: 49px;
+    height: 49px;
+}
+
+a {
+    font-size: 22px;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header>img {
+    width: 590px;
+    height: 523px;
+    border-radius: 3px;
+}
+
+header {
+    width: 100%;
+    height: 600px;
+    background: #FFFDFD;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header_item1>h1 {
+    width: 540px;
+    font-size: 45px;
+
+}
+
+.header_item1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+main {
+    width: 100%;
+    height: 547px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+main>h1 {
+    align-items: center;
+}
+
+main>p {
+    width: 1200px;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.main_item1>img {
+    width: 377px;
+    height: 325px;
+    border-radius: 11px;
+}
+
+.main_item1>p {
+    width: 800px;
+    font-size: 20px;
+}
+
+.main_item1 {
+    width: 1200px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+aside {
+    width: 100%;
+    height: 860px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+aside>img {
+    width: 1091px;
+    height: 601px;
+}
+
+aside>p {
+    width: 1200px;
+    font-size: 20px;
+    text-align: center;
+}
+
+aside>h1 {
+    align-items: center;
+}
+
+section {
+    width: 100%;
+    height: 547px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.section_item1>img {
+    width: 426px;
+    height: 404px;
+}
+
+.section_item1>p {
+    width: 800px;
+    font-size: 20px;
+
+}
+
+.section_item1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+footer {
+    width: 100%;
+    height: 420px;
+    background: #FFFDFD;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+}
+
+footer>p {
+    width: 1200px;
+    font-size: 20px;
+    text-align: center;
+}
+
+footer>h3 {
+    margin-top: 160px;
+}
+
+
+
+
+
+@media (max-width:750px) {
+    .box {
+        width: 750px;
+        height: 7000px;
+        margin: 0 auto;
+    }
+
+    nav {
+        width: 750px;
+        height: 200px;
+
+    }
+
+    header {
+        width: 750px;
+        height: 800px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    main {
+        width: 750px;
+        height: 1060px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    main>p {
+        width: 700px;
+    }
+
+    .main_item1 {
+        width: 750px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main_item1>p {
+        width: 570px;
+    }
+
+    aside {
+        width: 750px;
+        height: 723px;
+    }
+
+    aside>p {
+        width: 700px;
+    }
+
+    aside>img {
+        width: 630px;
+        height: 330px;
+    }
+
+    section {
+        width: 750px;
+        height: 765px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .section_item1 {
+        width: 750px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section_item1>p {
+        width: 700px;
+    }
+
+    footer {
+        width: 750px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    footer>p {
+        width: 700px;
+    }
+
+    footer>h3 {
+        margin-top: 100px;
+    }
+
+}
